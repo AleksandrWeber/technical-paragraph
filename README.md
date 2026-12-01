@@ -80,8 +80,9 @@ See the [`tests/`](tests/) directory for test cases.
 
 ```text
 technical-paragraph/
-├── SKILL.md
+├── LICENSE
 ├── README.md
+├── SKILL.md
 └── tests/
 ```
 
